@@ -23,7 +23,7 @@ ai/
     │   ├── openapi_httpbin.json   # Schema · 线上版（httpbin）
     │   └── openapi_postman.json   # Schema · 线上版（postman-echo）
     └── prompt-09-dify/            # 工程化篇 · 资料库与上线
-        ├── 退货政策.txt            # 知识库演示资料（虚构内容）
+        ├── 退货政策.txt           # 知识库演示资料（虚构内容）
         ├── get_order_api.py       # mock 接口 · 三种失败模拟版（88888 超时 / 99999 缺 eta / 未登记单号空结果）
         └── check_order.py         # Dify 代码执行节点的体检代码（判定 timeout / empty / ok）
 ```
